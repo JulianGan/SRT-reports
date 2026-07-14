@@ -1,0 +1,14 @@
+[
+  {
+    "path": "/mnt/workspace/slideredit_repro/models/slideredit_official/example_training_gstlora_iter500.safetensors",
+    "size_bytes": 179398464,
+    "sha256": "34224b5546c5442ef184095f26fec2dd718406fc7a238746dd4f48a9be0892e8",
+    "included": false
+  },
+  {
+    "path": "/mnt/workspace/slideredit_repro/models/slideredit_official/example_training_stlora_iter1200.pt",
+    "size_bytes": 67317277,
+    "sha256": "5180959d00532104d43498a084976754e4a78d738ae316b3012a33ae3febf11c",
+    "included": false
+  }
+]

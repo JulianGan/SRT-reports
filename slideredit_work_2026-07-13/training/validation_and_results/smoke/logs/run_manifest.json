@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-07-13T09:00:53.234166",
+  "mode": "smoke",
+  "profile": "efficient",
+  "python_executable": "/mnt/workspace/slideredit_repro/envs/slideredit_rocm/bin/python",
+  "python_version": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "torch_version": "2.10.0+git8514f05",
+  "hip_version": "7.2.53211",
+  "gpu_available": true,
+  "gpu_count": 1,
+  "gpu_total_vram_gib": 191.6875,
+  "official_train_script": "/mnt/workspace/slideredit_repro/src/SliderEdit/training/train_stlora_flux_kontext.py",
+  "official_train_script_sha256": "5d31bf98c9123b15193529e91df480c83e3757c20e21f7ed152157298281bd30",
+  "official_config": "/mnt/workspace/slideredit_repro/src/SliderEdit/training/configs/train_stlora_pps_flux_kontext.yaml",
+  "official_config_sha256": "654518f2f24aa82da7d93c214ce41492549794ae6ad0051d5ab29adcccf47667",
+  "generated_config": "/mnt/workspace/slideredit_repro/experiments/pps_repro/smoke/config/generated_config.yaml",
+  "generated_config_sha256": "3f380372e9c21bc76f8e923639696f00cb32e25715f36d9d3c8fa8c7d85a9455",
+  "model_path": "/mnt/workspace/slideredit_repro/models/FLUX.1-Kontext-dev",
+  "dataset_path": "/mnt/workspace/slideredit_repro/datasets/slideredit_faces_dataset",
+  "output_dir": "/mnt/workspace/slideredit_repro/experiments/pps_repro/smoke/checkpoints",
+  "resume_from_checkpoint": false,
+  "latest_checkpoint_before_launch": null,
+  "key_hyperparameters": {
+    "max_train_steps": 2,
+    "learning_rate": 5e-05,
+    "train_batch_size": 1,
+    "gradient_accumulation_steps": 1,
+    "lora_rank": 16,
+    "lora_dropout": 0.0,
+    "max_num_instructions_per_prompt": 2,
+    "checkpointing_steps": 1,
+    "validation_steps": 2,
+    "validation_lora_scales": [
+      0.0
+    ]
+  }
+}

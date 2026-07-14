@@ -1,0 +1,31 @@
+nohup: ignoring input
+========== GSTLORA TRANSFER EXPERIMENT ==========
+exp_name: laugh
+image: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/inputs/anime_input.png
+prompt: make the person laugh
+alphas: [1.0, 0.5, 0.0, -0.5, -1.0]
+========== LOAD PIPELINE ==========
+Loading pipeline components...:   0%|                                                        | 0/7 [00:00<?, ?it/s]
+Loading checkpoint shards:   0%|                                                             | 0/2 [00:00<?, ?it/s][ALoading checkpoint shards: 100%|█████████████████████████████████████████████████████| 2/2 [00:00<00:00, 53.91it/s]
+Loading pipeline components...:  29%|█████████████▋                                  | 2/7 [00:00<00:00, 12.59it/s]You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+Loading pipeline components...:  57%|███████████████████████████▍                    | 4/7 [00:00<00:00,  9.99it/s]
+Loading checkpoint shards:   0%|                                                             | 0/3 [00:00<?, ?it/s][ALoading checkpoint shards: 100%|█████████████████████████████████████████████████████| 3/3 [00:00<00:00, 46.54it/s]
+Loading pipeline components...: 100%|████████████████████████████████████████████████| 7/7 [00:00<00:00, 12.40it/s]Loading pipeline components...: 100%|████████████████████████████████████████████████| 7/7 [00:00<00:00, 11.97it/s]
+cpu_load_seconds: 0.628
+========== MOVE TO ROCM GPU ONCE ==========
+gpu_move_seconds: 12.489
+========== BASE MODEL CONTROL ==========
+BASE_MODEL_INFERENCE=PASS
+========== LOAD OFFICIAL GSTLORA ==========
+No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+GSTLORA_LOAD=PASS
+========== ALPHA SWEEP ==========
+alpha=1: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/outputs/alpha_pos_1.png
+alpha=0.5: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/outputs/alpha_pos_0p5.png
+alpha=0: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/outputs/alpha_pos_0.png
+alpha=-0.5: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/outputs/alpha_neg_0p5.png
+alpha=-1: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/outputs/alpha_neg_1.png
+comparison: /mnt/workspace/slideredit_repro/experiments/gstlora_transfer/laugh/comparisons/laugh_comparison.png
+GSTLORA_TRANSFER=PASS
+allocated_after_cleanup_gib: 0.0
+GSTLORA_TRANSFER_CLEANUP=PASS

@@ -1,0 +1,33 @@
+tracker_name: slider-edit
+wandb_run_name: stlora_pps_smoke
+output_dir: /mnt/workspace/slideredit_repro/experiments/pps_repro/smoke/checkpoints
+images_dataset_path: /mnt/workspace/slideredit_repro/datasets/slideredit_faces_dataset
+training_single_edit_prompts:
+- make the person laugh
+- make the hair curly
+- make the hair blonde
+- make the person fat
+max_num_instructions_per_prompt: 2
+pretrained_model_name_or_path: /mnt/workspace/slideredit_repro/models/FLUX.1-Kontext-dev
+seed: 0
+checkpointing_steps: 1
+validation_steps: 2
+validation_prompts:
+- - make the hair curly
+  - make the person laugh
+validation_images:
+- /mnt/workspace/slideredit_repro/datasets/slideredit_faces_dataset/woman_7.png
+validation_lora_scales:
+- 0.0
+lora_rank: 16
+lora_dropout: 0.0
+resume_from_checkpoint: false
+max_train_steps: 2
+lr_warmup_steps: 0
+learning_rate: 5.0e-05
+train_batch_size: 1
+gradient_accumulation_steps: 1
+guidance_scale: 3.5
+max_grad_norm: 1
+max_train_timesteps: 1000
+min_train_timesteps: 0

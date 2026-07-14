@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "start_time": "2026-07-13T16:29:49.970866",
+  "image": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/inputs/anime_input.png",
+  "prompt": "make the person sad",
+  "alphas": [
+    1.0,
+    0.5,
+    0.0,
+    -0.5,
+    -1.0
+  ],
+  "steps": 28,
+  "seed": 0,
+  "guidance_scale": 3.5,
+  "checkpoint": "/mnt/workspace/slideredit_repro/models/slideredit_official/example_training_gstlora_iter500.safetensors",
+  "runs": [
+    {
+      "alpha": 1.0,
+      "elapsed_seconds": 62.009353590000046,
+      "output": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/outputs/alpha_pos_1.png"
+    },
+    {
+      "alpha": 0.5,
+      "elapsed_seconds": 62.014066359000026,
+      "output": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/outputs/alpha_pos_0p5.png"
+    },
+    {
+      "alpha": 0.0,
+      "elapsed_seconds": 61.99479819599992,
+      "output": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/outputs/alpha_pos_0.png"
+    },
+    {
+      "alpha": -0.5,
+      "elapsed_seconds": 61.99351217200001,
+      "output": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/outputs/alpha_neg_0p5.png"
+    },
+    {
+      "alpha": -1.0,
+      "elapsed_seconds": 61.995874308999646,
+      "output": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/outputs/alpha_neg_1.png"
+    }
+  ],
+  "end_time": "2026-07-13T16:36:20.835338",
+  "comparison": "/mnt/workspace/slideredit_repro/experiments/gstlora_transfer/sad/comparisons/sad_comparison.png"
+}
