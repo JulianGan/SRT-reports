@@ -1,0 +1,80 @@
+{
+  "model": "CLIP ViT-B/32",
+  "avg_same": 0.7007,
+  "avg_random": 0.5719,
+  "avg_delta": 0.1287,
+  "results": [
+    {
+      "artist": "wakatsuki_misato",
+      "avg_same": 0.4913,
+      "avg_random": 0.53,
+      "delta": -0.0388
+    },
+    {
+      "artist": "yumu_(8181018)",
+      "avg_same": 0.7588,
+      "avg_random": 0.549,
+      "delta": 0.2098
+    },
+    {
+      "artist": "freedom_nakai",
+      "avg_same": 0.8024,
+      "avg_random": 0.5474,
+      "delta": 0.255
+    },
+    {
+      "artist": "art_of_neight",
+      "avg_same": 0.6318,
+      "avg_random": 0.5182,
+      "delta": 0.1136
+    },
+    {
+      "artist": "kazuma_(theworld000021)",
+      "avg_same": 0.5816,
+      "avg_random": 0.5005,
+      "delta": 0.0812
+    },
+    {
+      "artist": "yuni_0205",
+      "avg_same": 0.8549,
+      "avg_random": 0.6535,
+      "delta": 0.2013
+    },
+    {
+      "artist": "hazuki_haru",
+      "avg_same": 0.6409,
+      "avg_random": 0.6322,
+      "delta": 0.0087
+    },
+    {
+      "artist": "nephlite",
+      "avg_same": 0.8315,
+      "avg_random": 0.6945,
+      "delta": 0.137
+    },
+    {
+      "artist": "watarai_keiji",
+      "avg_same": 0.7345,
+      "avg_random": 0.5872,
+      "delta": 0.1474
+    },
+    {
+      "artist": "ayumi_(830890)",
+      "avg_same": 0.6112,
+      "avg_random": 0.4127,
+      "delta": 0.1985
+    },
+    {
+      "artist": "ameno_(a_meno0)",
+      "avg_same": 0.805,
+      "avg_random": 0.6832,
+      "delta": 0.1218
+    },
+    {
+      "artist": "chatsune_(white_lolita)",
+      "avg_same": 0.6642,
+      "avg_random": 0.5546,
+      "delta": 0.1095
+    }
+  ]
+}
