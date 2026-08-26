@@ -1,0 +1,5 @@
+Pillow==12.3.0
+torch==2.7.1
+transformers==4.57.1
+huggingface_hub==0.32.0
+accelerate==1.7.0

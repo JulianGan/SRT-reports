@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Model weights and caches
+models/
+.hf_cache/
+.modelscope/
+*.safetensors
+*.bin
+*.gguf
+
+# Runtime logs
+logs/
+
+# System files
+.DS_Store
+Thumbs.db

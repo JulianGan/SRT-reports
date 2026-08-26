@@ -1,0 +1,26 @@
+# Python and Node environments / caches
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+
+# Downloaded model weights and Hugging Face caches
+.cache/
+hf_cache/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Upstream clone: obtain it from its recorded public revision instead.
+NEO_position_bias_screen/third_party/
+
+# Local or server-only logs and generated runtime metadata
+NEO_position_bias_screen/server/
+NEO_position_bias_screen/results/model_revision.txt
+NEO_position_bias_screen/results/custom_code_files.txt
+NEO_position_bias_screen/results/*.log

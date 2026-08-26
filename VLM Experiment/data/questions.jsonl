@@ -1,0 +1,8 @@
+{"id": "count_01", "task": "object_counting", "image": "images/count_01.png", "question": "图中有多少个红色圆形？只回答数字。", "reference": "5", "answer_type": "integer"}
+{"id": "count_02", "task": "object_counting", "image": "images/count_02.png", "question": "图中有多少个绿色三角形？只回答数字。", "reference": "6", "answer_type": "integer"}
+{"id": "ocr_01", "task": "ocr", "image": "images/ocr_01.png", "question": "请读取图片中的会议通知。会议房间号是什么？只回答房间号。", "reference": "A-201", "answer_type": "exact"}
+{"id": "ocr_02", "task": "ocr", "image": "images/ocr_02.png", "question": "请读取图片中的费用清单。TOTAL对应的数值是多少？只回答数字。", "reference": "128.50", "answer_type": "number"}
+{"id": "chart_01", "task": "chart_understanding", "image": "images/chart_01.png", "question": "根据柱状图，数值最高的是哪个类别？只回答类别字母。", "reference": "D", "answer_type": "exact"}
+{"id": "chart_02", "task": "chart_understanding", "image": "images/chart_02.png", "question": "根据折线图，从2023年到2024年，数值增加了多少？只回答数字。", "reference": "15", "answer_type": "integer"}
+{"id": "spatial_01", "task": "spatial_reasoning", "image": "images/spatial_01.png", "question": "红色圆形位于蓝色正方形的哪一侧？只回答“左侧”或“右侧”。", "reference": "左侧", "answer_type": "exact"}
+{"id": "spatial_02", "task": "spatial_reasoning", "image": "images/spatial_02.png", "question": "绿色三角形位于黄色矩形的什么方向？只回答“上方”或“下方”。", "reference": "上方", "answer_type": "exact"}
